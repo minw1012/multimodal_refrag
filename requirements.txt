@@ -1,0 +1,20 @@
+# Core
+torch>=2.1.0
+torchvision>=0.16.0
+
+# HuggingFace
+transformers>=4.51.0      # Qwen3 MoE support requires recent transformers
+accelerate>=0.27.0
+peft>=0.10.0              # LoRA for decoder
+sentencepiece             # tokenizer backend (some models)
+protobuf                  # required by sentencepiece / transformers
+tiktoken                  # Qwen tokenizer backend
+
+# Encoders
+open_clip_torch>=2.24.0   # CLIP ViT-H-14
+timm                      # required by open_clip for ViT trunk
+
+# Data / utils
+numpy>=1.24.0
+Pillow>=9.0.0             # image loading in dataset
+matplotlib>=3.5.0         # optional: --plot_loss curve in Phase CPT
